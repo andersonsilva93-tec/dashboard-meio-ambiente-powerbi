@@ -14,6 +14,8 @@
 
 **Um painel analítico para enxergar o Brasil ambiental em camadas: energia, água, emissões, cobertura, território e clima — com navegação 3D e cruzamento de filtros entre páginas.**
 
+<img src="images/capa.png" width="100%" alt="Capa do Dashboard de Meio Ambiente — Planeta Órbita" />
+
 </div>
 
 ---
@@ -41,21 +43,30 @@ A proposta é sair do gráfico isolado e construir uma experiência de investiga
 
 ## 🧭 Estrutura do dashboard
 
+As **18 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, Cobertura e Uso da Terra, Desmatamento e Focos, Energia, Água e Esgoto, Resíduos, Cartografia Temática, Documentos e Condicionantes, Descarbonização, Metodologia e Fontes, Cruzamentos por UF, Dinâmica Brasil no Tempo, Índice de Pressão Ambiental, Análises Guiadas, Ambiente 3D Integrado e NASA e Material Particulado.
+
 | Área | O que o usuário encontra |
 |---|---|
 | 🏠 **Capa — Planeta Órbita** | Entrada visual do relatório, identidade do autor e navegação inicial |
-| 🗂️ **Central** | Visão consolidada de KPIs e acesso aos módulos |
+| 🗂️ **Central de Indicadores** | Visão consolidada de KPIs e acesso aos módulos |
+| 🏭 **Emissões GEE** | KPIs, ranking e leitura de fontes emissoras |
+| 🌳 **Cobertura e Uso da Terra** | Cobertura territorial e detalhamento |
+| 🔥 **Desmatamento e Focos** | Pressão sobre a floresta e focos de calor |
 | ⚡ **Energia** | Indicadores e comparativos do tema energia |
-| 💧 **Água** | Indicadores, tabela analítica e totais do tema água |
-| 🏭 **Emissões** | KPIs, ranking por setor e leitura de fontes emissoras |
-| 🌱 **Descarbonização** | Trajetória, KPIs e leitura de transição |
-| 🌳 **Cobertura** | Cobertura territorial e detalhamento |
-| 🛰️ **NASA Brasil** | Camada de dados e visualizações de referência espacial/ambiental |
+| 💧 **Água e Esgoto** | Indicadores e totais de saneamento |
+| ♻️ **Resíduos** | Geração e destinação de resíduos |
 | 🗺️ **Cartografia Temática** | Mapas temáticos com camadas e interação territorial |
-| 🧭 **Mapeamento Digital** | Leitura digital do território e cruzamentos |
-| 🌐 **Ambiente 3D** | Mapa 3D interativo do Brasil com camadas selecionáveis |
-| 📄 **Documentos** | Área documental do projeto |
-| 🔬 **Metodologia e Análises** | Premissas, métodos e interpretações |
+| 📄 **Documentos e Condicionantes** | Área documental do projeto |
+| 🌱 **Descarbonização** | Trajetória, KPIs e leitura de transição |
+| 🔬 **Metodologia e Fontes** | Premissas, métodos e fontes |
+| 🧭 **Cruzamentos por UF** | Comparação territorial entre estados |
+| ⏳ **Dinâmica Brasil no Tempo** | Séries históricas 1970–2025 |
+| 📍 **Índice de Pressão Ambiental** | Leitura sintética de pressão por território |
+| 🧪 **Análises Guiadas** | Investigações orientadas por pergunta |
+| 🌐 **Ambiente 3D Integrado** | Mapa 3D interativo do Brasil com camadas selecionáveis |
+| 🛰️ **NASA e Material Particulado** | Camada de referência espacial e qualidade do ar |
+
+**Fontes citadas no relatório:** SEEG, MapBiomas, INPE, EPE, SINISA e SINIR. Período dos dados: **1970 a 2025**, com focos até 2026 parcial.
 
 A navegação usa **botões, ícones e cruzamentos (cross-filter) em todas as páginas**, para que um recorte feito em um módulo continue fazendo sentido nos demais.
 
@@ -104,8 +115,9 @@ O layout foi desenhado como identidade, não como enfeite:
 ```text
 dashboard-meio-ambiente-powerbi/
 │
-├── images/          # Capturas das páginas do dashboard
+├── images/          # Capturas reais das páginas do dashboard
 ├── docs/            # Dicionário de indicadores e notas de metodologia
+├── background/      # Referências do layout e da identidade visual
 ├── powerbi/         # Referências do relatório e do tema visual
 └── README.md        # Apresentação do projeto
 ```
@@ -139,7 +151,8 @@ dashboard-meio-ambiente-powerbi/
 
 ## 🚀 Roadmap
 
-- [ ] Publicar capturas validadas de cada módulo neste README
+- [x] Publicar a captura da capa neste README
+- [ ] Publicar capturas validadas dos demais módulos neste README
 - [ ] Documentar o dicionário completo de indicadores em `docs/`
 - [ ] Registrar medidas DAX de referência e regras de validação
 - [ ] Adicionar vídeo curto de navegação pelo ambiente 3D
