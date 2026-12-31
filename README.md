@@ -1,0 +1,166 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:06281f,50:0b4f3a,100:0ea5a4&text=Dashboard%20de%20Meio%20Ambiente&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Power%20BI%20%7C%20Noite%20Amaz%C3%B4nica%203D%20%7C%2018%20p%C3%A1ginas%20interativas&descAlignY=60&descSize=18" width="100%" alt="Dashboard de Meio Ambiente em Power BI" />
+
+<br/>
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Medidas%20%26%20KPIs-0b4f3a?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-ETL-0EA5A4?style=for-the-badge)
+![Modelagem](https://img.shields.io/badge/Modelagem-Dimensional-06281f?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Portf%C3%B3lio-0EA5A4?style=for-the-badge)
+
+<br/><br/>
+
+**Um painel analítico para enxergar o Brasil ambiental em camadas: energia, água, emissões, cobertura, território e clima — com navegação 3D e cruzamento de filtros entre páginas.**
+
+</div>
+
+---
+
+## 📌 Visão geral
+
+O **Dashboard de Meio Ambiente** é um relatório interativo em **Power BI** com **18 páginas**, identidade visual própria no tema **Noite Amazônica 3D** e padrão de leitura **Brasil/UF**.
+
+A proposta é sair do gráfico isolado e construir uma experiência de investigação: o usuário navega por botões e ícones, cruza filtros entre páginas, compara territórios e aprofunda cada tema sem perder o contexto nacional.
+
+> Pergunta central do projeto: **como transformar dados ambientais dispersos em uma leitura territorial clara, comparável e útil para decidir?**
+
+---
+
+## 🎯 Objetivo do projeto
+
+- Consolidar indicadores ambientais em uma **visão executiva e territorial** do Brasil
+- Permitir comparação **entre estados (UF)** e aprofundamento por tema
+- Apoiar leitura de **energia, água, emissões, descarbonização e cobertura**
+- Integrar **cartografia temática e mapeamento digital** à análise tabular
+- Usar dados de referência como **NASA** e **MapBiomas** em uma narrativa visual única
+- Demonstrar, em portfólio, o ciclo completo: **ETL → modelagem → DAX → design → validação**
+
+---
+
+## 🧭 Estrutura do dashboard
+
+| Área | O que o usuário encontra |
+|---|---|
+| 🏠 **Capa — Planeta Órbita** | Entrada visual do relatório, identidade do autor e navegação inicial |
+| 🗂️ **Central** | Visão consolidada de KPIs e acesso aos módulos |
+| ⚡ **Energia** | Indicadores e comparativos do tema energia |
+| 💧 **Água** | Indicadores, tabela analítica e totais do tema água |
+| 🏭 **Emissões** | KPIs, ranking por setor e leitura de fontes emissoras |
+| 🌱 **Descarbonização** | Trajetória, KPIs e leitura de transição |
+| 🌳 **Cobertura** | Cobertura territorial e detalhamento |
+| 🛰️ **NASA Brasil** | Camada de dados e visualizações de referência espacial/ambiental |
+| 🗺️ **Cartografia Temática** | Mapas temáticos com camadas e interação territorial |
+| 🧭 **Mapeamento Digital** | Leitura digital do território e cruzamentos |
+| 🌐 **Ambiente 3D** | Mapa 3D interativo do Brasil com camadas selecionáveis |
+| 📄 **Documentos** | Área documental do projeto |
+| 🔬 **Metodologia e Análises** | Premissas, métodos e interpretações |
+
+A navegação usa **botões, ícones e cruzamentos (cross-filter) em todas as páginas**, para que um recorte feito em um módulo continue fazendo sentido nos demais.
+
+---
+
+## 🎨 Design — Noite Amazônica 3D
+
+O layout foi desenhado como identidade, não como enfeite:
+
+- 🌌 **Tema escuro amazônico** com contraste pensado para leitura prolongada
+- 🪐 **Capa Planeta Órbita** com globo, foto e marca do autor
+- 🧩 **Ícones em tudo**, inclusive nos botões de navegação
+- 🗺️ **Mapa 3D HTML interativo** dentro do próprio dashboard, sem botão externo
+- 🧱 **Visual customizado de mapa do Brasil em 3D** com dezenas de camadas, botões flutuantes recolhíveis e cross-filter
+- 🔄 **Interação natural:** arrastar para girar o mapa sem “deitar” a cena, mantendo as camadas nítidas
+- 🇧🇷 **Padrão Brasil/UF** em títulos, filtros e comparativos
+
+---
+
+## 🏗️ Arquitetura da solução
+
+### 1. Camada de dados — ETL
+
+- Extração e tratamento no **Power Query (linguagem M)**
+- Padronização de nomes, tipos, períodos e unidades
+- Organização por tema e território para comparabilidade entre UFs
+- Fontes de referência ambiental e territorial, incluindo **NASA** e **MapBiomas**
+
+### 2. Camada analítica — modelagem + DAX
+
+- **Modelagem dimensional** orientada a perguntas de negócio
+- Medidas DAX para KPIs, participações, rankings e comparativos
+- Percentuais e totais validados por conferência visual e cruzamento de filtros
+- Regras de leitura consistentes entre páginas para o cross-filter funcionar como investigação, não como ruído
+
+### 3. Camada visual — experiência
+
+- Storytelling em ordem de decisão: **visão geral → tema → território → detalhe**
+- KPIs com hierarquia clara, slicers padronizados e navegação por botões
+- Mapas e ambiente 3D como ferramenta analítica, não apenas ilustração
+
+---
+
+## 📁 Estrutura deste repositório
+
+```text
+dashboard-meio-ambiente-powerbi/
+│
+├── images/          # Capturas das páginas do dashboard
+├── docs/            # Dicionário de indicadores e notas de metodologia
+├── powerbi/         # Referências do relatório e do tema visual
+└── README.md        # Apresentação do projeto
+```
+
+> Por governança e privacidade, dados brutos e arquivos internos do relatório não são publicados neste repositório. Aqui fica a **apresentação do projeto**: problema, arquitetura, design e aprendizados.
+
+---
+
+## 🔍 Principais análises possibilitadas
+
+✅ Comparar indicadores ambientais **entre estados** em um mesmo padrão de leitura  
+✅ Cruzar **tema + território + período** sem reconstruir o relatório  
+✅ Identificar **setores e territórios críticos** em emissões e cobertura  
+✅ Acompanhar a **trajetória de descarbonização** com KPIs dedicados  
+✅ Explorar o Brasil em **mapa 3D com camadas** e voltar ao detalhe tabular  
+✅ Conectar **dados de referência (NASA/MapBiomas)** à decisão local  
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+- **Power BI** — relatório, navegação, bookmarks e publicação
+- **Power Query / M** — ETL e preparação dos dados
+- **DAX** — medidas, KPIs, rankings e comparativos
+- **Modelagem dimensional** — organização analítica do modelo
+- **Visual customizado (`.pbiviz`)** — mapa do Brasil em 3D com camadas
+- **HTML interativo** — experiência de mapa 3D dentro do dashboard
+- **Git e GitHub** — versionamento e apresentação do portfólio
+
+---
+
+## 🚀 Roadmap
+
+- [ ] Publicar capturas validadas de cada módulo neste README
+- [ ] Documentar o dicionário completo de indicadores em `docs/`
+- [ ] Registrar medidas DAX de referência e regras de validação
+- [ ] Adicionar vídeo curto de navegação pelo ambiente 3D
+- [ ] Evoluir alertas e metas por tema e por UF
+
+---
+
+## 👤 Autor
+
+**Anderson Eduardo da Silva**  
+Engenheiro Polímata em transição para Data Science, Inteligência Artificial e Analytics  
+Gestor Ambiental · Engenheiro Ambiental e Sanitarista
+
+🔗 [LinkedIn](https://www.linkedin.com/in/anderson-eduardo-da-silva-tec/) · 🐙 [GitHub](https://github.com/andersonsilva93-tec)
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0ea5a4,50:0b4f3a,100:06281f&section=footer" width="100%" alt="" />
+
+*Dados ambientais, leitura territorial e design a serviço da decisão.*
+
+</div>
