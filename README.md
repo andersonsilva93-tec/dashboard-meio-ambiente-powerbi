@@ -178,7 +178,7 @@ As **18 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, C
 
 ## 🔗 Acesso ao Dashboard
 
-[Abrir no Power BI](https://app.powerbi.com/groups/me/reports/727e7ad6-04b2-47fb-b560-f731a95074ae) — link interno, requer login na conta do autor; link público em preparação.
+➡️ **[Abrir o dashboard publicado no Power BI](https://app.powerbi.com/view?r=eyJrIjoiM2EyZWM3YmQtZmVlZS00ODQzLTk3OGYtY2UwNDI2NmZhYjI0IiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
 
 ---
 
