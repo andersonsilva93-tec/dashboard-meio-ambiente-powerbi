@@ -176,6 +176,12 @@ As **18 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, C
 
 ---
 
+## 🧰 Stack
+
+**Stack:** Power BI · DAX · visual customizado de mapa 3D · cartografia temática · tema Noite Amazônica 3D
+
+---
+
 ## 🛠️ Tecnologias utilizadas
 
 - **Power BI** — relatório, navegação, bookmarks e publicação
