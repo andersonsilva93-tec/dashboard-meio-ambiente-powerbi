@@ -176,12 +176,6 @@ As **18 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, C
 
 ---
 
-## 🔗 Acesso ao Dashboard
-
-➡️ **[Abrir o dashboard publicado no Power BI](https://app.powerbi.com/groups/me/reports/727e7ad6-04b2-47fb-b560-f731a95074ae)**
-
----
-
 ## 🧰 Stack
 
 **Stack:** Power BI · DAX · visual customizado de mapa 3D · cartografia temática · tema Noite Amazônica 3D
@@ -220,7 +214,7 @@ Gestor Ambiental · Engenheiro Ambiental e Sanitarista
 
 ## 📄 Licença
 
-Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição, inclusive para uso comercial.
+Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição e autorização do autor, inclusive para uso comercial. Reprodução sem atribuição ou sem autorização do autor configura plágio e violação de direitos autorais, nos termos da Lei nº 9.610/1998.
 
 ---
 
