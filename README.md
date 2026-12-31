@@ -28,6 +28,15 @@ A proposta é sair do gráfico isolado e construir uma experiência de investiga
 
 > Pergunta central do projeto: **como transformar dados ambientais dispersos em uma leitura territorial clara, comparável e útil para decidir?**
 
+### KPIs da Central (2025 / Brasil)
+
+| Indicador | Valor |
+|---|---|
+| Emissões | **2,06 Bi tCO2e** |
+| Focos | **136,39 mil** |
+| Floresta | **505,74 Mi ha** |
+| Atendimento de água | **84,53%** |
+
 ---
 
 ## 🎯 Objetivo do projeto
@@ -37,13 +46,99 @@ A proposta é sair do gráfico isolado e construir uma experiência de investiga
 - Apoiar leitura de **energia, água, emissões, descarbonização e cobertura**
 - Integrar **cartografia temática e mapeamento digital** à análise tabular
 - Usar dados de referência como **NASA** e **MapBiomas** em uma narrativa visual única
-- Demonstrar, em portfólio, o ciclo completo: **ETL → modelagem → DAX → design → validação**
+
+---
+
+## 📁 Estrutura do repositório
+
+```text
+dashboard-meio-ambiente-powerbi/
+│
+├── background/      # Referências do layout e da identidade visual
+├── docs/            # Dicionário de dados e de indicadores
+│   ├── dicionario_dados.md
+│   └── dicionario-de-indicadores.md
+├── images/          # Capturas reais das páginas do dashboard
+├── powerbi/         # Referências do relatório e do tema visual
+└── README.md        # Apresentação do projeto
+```
+
+> Sem pasta `data/` pública: por governança e privacidade, dados brutos e arquivos internos do relatório não são publicados. O dicionário em `docs/` descreve fontes, períodos e regras sem expor base bruta.
+
+---
+
+## 🎨 Design e prototipação — Noite Amazônica 3D
+
+O layout foi desenhado como identidade, não como enfeite:
+
+- 🌌 **Tema escuro amazônico** com contraste pensado para leitura prolongada
+- 🪐 **Capa Planeta Órbita** com globo, foto e marca do autor
+- 🧩 **Ícones em tudo**, inclusive nos botões de navegação
+- 🗺️ **Mapa 3D HTML interativo** dentro do próprio dashboard, sem botão externo
+- 🧱 **Visual customizado de mapa do Brasil em 3D** com dezenas de camadas, botões flutuantes recolhíveis e cross-filter
+- 🔄 **Interação natural:** arrastar para girar o mapa sem “deitar” a cena, mantendo as camadas nítidas
+- 🇧🇷 **Padrão Brasil/UF** em títulos, filtros e comparativos
+
+---
+
+## 🏗️ Arquitetura da solução
+
+### 1. Camada de dados — ETL
+
+Fontes e períodos evidenciados:
+
+| Fonte | Tema | Período |
+|---|---|---|
+| SEEG | Emissões GEE Brasil/UF por setor | 1990–2025 |
+| MapBiomas | Cobertura e uso da terra | 1985–2025 |
+| INPE/PRODES | Desmatamento e focos | focos 2026 parcial |
+| EPE/BEN | Energia | 1970–2025 |
+| SINISA | Água e esgoto | 2025 |
+| SINIR/SINISA | Resíduos | — |
+| NASA | Material particulado | — |
+| Cartografia temática | Camadas territoriais | — |
+
+Processo de ETL (ferramenta, etapas e transformações), Power Query, SQL e Python: **não evidenciados** na extração do modelo — não afirmados aqui.
+
+### 2. Camada analítica — modelagem + DAX
+
+- KPIs da Central e cruzamentos (cross-filter) entre páginas são evidenciados no relatório
+- Tabelas fato e dimensão, colunas, relacionamentos, medidas DAX e fórmulas: **não evidenciados** na extração — preencher somente com o modelo (PBIP) em mãos, sem inventar
+
+### 3. Camada visual — dashboard
+
+- Storytelling em ordem de decisão: **visão geral → tema → território → detalhe**
+- KPIs com hierarquia clara, slicers padronizados e navegação por botões e ícones
+- Mapas e ambiente 3D como ferramenta analítica, não apenas ilustração
+- Navegação com **botões, ícones e cruzamentos (cross-filter) em todas as páginas**
+
+---
+
+## 🗂️ Estrutura de dados
+
+As fontes por tema e período estão na camada de dados acima e no dicionário em `docs/dicionario_dados.md`.
+
+**Tabelas fato e dimensão: não documentadas.** A extração somente leitura não evidenciou tabelas, colunas nem relacionamentos do modelo interno, por isso nenhuma estrutura é afirmada aqui.
+
+---
+
+## ⭐ Modelagem dimensional
+
+**Modelo interno não evidenciado** na extração: relacionamentos, grãos e direção de filtro ainda não foram documentados. Esta seção será preenchida a partir do modelo (PBIP), sem inferência.
+
+---
+
+## 📐 Métricas criadas (DAX)
+
+Indicadores exibidos na Central de Indicadores (2025/Brasil): emissões de **2,06 Bi tCO2e**, **136,39 mil** focos, **505,74 Mi ha** de floresta e **84,53%** de atendimento de água.
+
+Medidas DAX, categorias e fórmulas: **não evidenciadas** na extração — não reproduzidas aqui.
 
 ---
 
 ## 🧭 Estrutura do dashboard
 
-As **18 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, Cobertura e Uso da Terra, Desmatamento e Focos, Energia, Água e Esgoto, Resíduos, Cartografia Temática, Documentos e Condicionantes, Descarbonização, Metodologia e Fontes, Cruzamentos por UF, Dinâmica Brasil no Tempo, Índice de Pressão Ambiental, Análises Guiadas, Ambiente 3D Integrado e NASA e Material Particulado.
+As **18 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, Cobertura e Uso da Terra, Desmatamento e Focos, Energia, Água e Esgoto, Resíduos, Cartografia Temática, Documentos e Condicionantes, Descarbonização, Metodologia e Fontes, Cruzamentos por UF, Dinâmica Brasil no Tempo, Índice de Pressão Ambiental, Análises Guiadas, NASA e Material Particulado e Ambiente 3D Integrado.
 
 | Área | O que o usuário encontra |
 |---|---|
@@ -63,88 +158,30 @@ As **18 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, C
 | ⏳ **Dinâmica Brasil no Tempo** | Séries históricas 1970–2025 |
 | 📍 **Índice de Pressão Ambiental** | Leitura sintética de pressão por território |
 | 🧪 **Análises Guiadas** | Investigações orientadas por pergunta |
-| 🌐 **Ambiente 3D Integrado** | Mapa 3D interativo do Brasil com camadas selecionáveis |
 | 🛰️ **NASA e Material Particulado** | Camada de referência espacial e qualidade do ar |
+| 🌐 **Ambiente 3D Integrado** | Mapa 3D interativo do Brasil com camadas selecionáveis |
 
-**Fontes citadas no relatório:** SEEG, MapBiomas, INPE, EPE, SINISA e SINIR. Período dos dados: **1970 a 2025**, com focos até 2026 parcial.
-
-A navegação usa **botões, ícones e cruzamentos (cross-filter) em todas as páginas**, para que um recorte feito em um módulo continue fazendo sentido nos demais.
-
----
-
-## 🎨 Design — Noite Amazônica 3D
-
-O layout foi desenhado como identidade, não como enfeite:
-
-- 🌌 **Tema escuro amazônico** com contraste pensado para leitura prolongada
-- 🪐 **Capa Planeta Órbita** com globo, foto e marca do autor
-- 🧩 **Ícones em tudo**, inclusive nos botões de navegação
-- 🗺️ **Mapa 3D HTML interativo** dentro do próprio dashboard, sem botão externo
-- 🧱 **Visual customizado de mapa do Brasil em 3D** com dezenas de camadas, botões flutuantes recolhíveis e cross-filter
-- 🔄 **Interação natural:** arrastar para girar o mapa sem “deitar” a cena, mantendo as camadas nítidas
-- 🇧🇷 **Padrão Brasil/UF** em títulos, filtros e comparativos
-
----
-
-## 🏗️ Arquitetura da solução
-
-### 1. Camada de dados — ETL
-
-- Extração e tratamento no **Power Query (linguagem M)**
-- Padronização de nomes, tipos, períodos e unidades
-- Organização por tema e território para comparabilidade entre UFs
-- Fontes de referência ambiental e territorial, incluindo **NASA** e **MapBiomas**
-
-### 2. Camada analítica — modelagem + DAX
-
-- **Modelagem dimensional** orientada a perguntas de negócio
-- Medidas DAX para KPIs, participações, rankings e comparativos
-- Percentuais e totais validados por conferência visual e cruzamento de filtros
-- Regras de leitura consistentes entre páginas para o cross-filter funcionar como investigação, não como ruído
-
-### 3. Camada visual — experiência
-
-- Storytelling em ordem de decisão: **visão geral → tema → território → detalhe**
-- KPIs com hierarquia clara, slicers padronizados e navegação por botões
-- Mapas e ambiente 3D como ferramenta analítica, não apenas ilustração
-
----
-
-## 📁 Estrutura deste repositório
-
-```text
-dashboard-meio-ambiente-powerbi/
-│
-├── images/          # Capturas reais das páginas do dashboard
-├── docs/            # Dicionário de indicadores e notas de metodologia
-├── background/      # Referências do layout e da identidade visual
-├── powerbi/         # Referências do relatório e do tema visual
-└── README.md        # Apresentação do projeto
-```
-
-> Por governança e privacidade, dados brutos e arquivos internos do relatório não são publicados neste repositório. Aqui fica a **apresentação do projeto**: problema, arquitetura, design e aprendizados.
+> Capturas das páginas internas serão publicadas a partir da versão promovida do relatório; por enquanto, a vitrine é a capa acima.
 
 ---
 
 ## 🔍 Principais análises possibilitadas
 
-✅ Comparar indicadores ambientais **entre estados** em um mesmo padrão de leitura  
-✅ Cruzar **tema + território + período** sem reconstruir o relatório  
-✅ Identificar **setores e territórios críticos** em emissões e cobertura  
-✅ Acompanhar a **trajetória de descarbonização** com KPIs dedicados  
-✅ Explorar o Brasil em **mapa 3D com camadas** e voltar ao detalhe tabular  
-✅ Conectar **dados de referência (NASA/MapBiomas)** à decisão local  
+✅ Comparar indicadores ambientais **entre estados** em um mesmo padrão de leitura
+✅ Cruzar **tema + território + período** sem reconstruir o relatório
+✅ Identificar **setores e territórios críticos** em emissões e cobertura
+✅ Acompanhar a **trajetória de descarbonização** com KPIs dedicados
+✅ Explorar o Brasil em **mapa 3D com camadas** e voltar ao detalhe tabular
+✅ Conectar **dados de referência (NASA/MapBiomas)** à decisão local
 
 ---
 
 ## 🛠️ Tecnologias utilizadas
 
 - **Power BI** — relatório, navegação, bookmarks e publicação
-- **Power Query / M** — ETL e preparação dos dados
-- **DAX** — medidas, KPIs, rankings e comparativos
-- **Modelagem dimensional** — organização analítica do modelo
 - **Visual customizado (`.pbiviz`)** — mapa do Brasil em 3D com camadas
 - **HTML interativo** — experiência de mapa 3D dentro do dashboard
+- **Design de dashboards** — tema Noite Amazônica 3D, ícones e cross-filter
 - **Git e GitHub** — versionamento e apresentação do portfólio
 
 ---
@@ -152,9 +189,8 @@ dashboard-meio-ambiente-powerbi/
 ## 🚀 Roadmap
 
 - [x] Publicar a captura da capa neste README
-- [ ] Publicar capturas validadas dos demais módulos neste README
-- [ ] Documentar o dicionário completo de indicadores em `docs/`
-- [ ] Registrar medidas DAX de referência e regras de validação
+- [ ] Publicar capturas validadas da versão promovida do relatório
+- [ ] Documentar tabelas, relacionamentos e medidas a partir do modelo (PBIP)
 - [ ] Adicionar vídeo curto de navegação pelo ambiente 3D
 - [ ] Evoluir alertas e metas por tema e por UF
 
@@ -162,11 +198,17 @@ dashboard-meio-ambiente-powerbi/
 
 ## 👤 Autor
 
-**Anderson Eduardo da Silva**  
-Engenheiro Polímata em transição para Data Science, Inteligência Artificial e Analytics  
+**Anderson Eduardo da Silva**
+Engenheiro Polímata em transição para Data Science, Inteligência Artificial e Analytics
 Gestor Ambiental · Engenheiro Ambiental e Sanitarista
 
 🔗 [LinkedIn](https://www.linkedin.com/in/anderson-eduardo-da-silva-tec/) · 🐙 [GitHub](https://github.com/andersonsilva93-tec)
+
+---
+
+## 📄 Licença
+
+Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo apenas com atribuição e sem uso comercial sem autorização.
 
 ---
 
