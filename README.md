@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:06281f,50:0b4f3a,100:0ea5a4&text=Dashboard%20de%20Meio%20Ambiente&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Power%20BI%20%7C%20Noite%20Amaz%C3%B4nica%203D%20%7C%2018%20p%C3%A1ginas%20interativas&descAlignY=60&descSize=18" width="100%" alt="Dashboard de Meio Ambiente em Power BI" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:06281f,50:0b4f3a,100:0ea5a4&text=Dashboard%20de%20Meio%20Ambiente&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Power%20BI%20%7C%20Noite%20Amaz%C3%B4nica%203D%20%7C%2020%20p%C3%A1ginas%20interativas&descAlignY=60&descSize=18" width="100%" alt="Dashboard de Meio Ambiente em Power BI" />
 
 <br/>
 
@@ -22,7 +22,7 @@
 
 ## 📌 Visão geral
 
-O **Dashboard de Meio Ambiente** é um relatório interativo em **Power BI** com **18 páginas**, identidade visual própria no tema **Noite Amazônica 3D** e padrão de leitura **Brasil/UF**.
+O **Dashboard de Meio Ambiente** é um relatório interativo em **Power BI** com **20 páginas**, identidade visual própria no tema **Noite Amazônica 3D** e padrão de leitura **Brasil/UF**.
 
 A proposta é sair do gráfico isolado e construir uma experiência de investigação: o usuário navega por botões e ícones, cruza filtros entre páginas, compara territórios e aprofunda cada tema sem perder o contexto nacional.
 
@@ -138,7 +138,7 @@ Medidas DAX, categorias e fórmulas: **não evidenciadas** na extração — nã
 
 ## 🧭 Estrutura do dashboard
 
-As **18 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, Cobertura e Uso da Terra, Desmatamento e Focos, Energia, Água e Esgoto, Resíduos, Cartografia Temática, Documentos e Condicionantes, Descarbonização, Metodologia e Fontes, Cruzamentos por UF, Dinâmica Brasil no Tempo, Índice de Pressão Ambiental, Análises Guiadas, NASA e Material Particulado e Ambiente 3D Integrado.
+As **20 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, Cobertura e Uso da Terra, Desmatamento e Focos, Energia, Água e Esgoto, Resíduos, Cartografia Temática, Documentos e Condicionantes, Descarbonização, Metodologia e Fontes, Cruzamentos por UF, Dinâmica Brasil no Tempo, Índice de Pressão Ambiental, Análises Guiadas, NASA e Material Particulado e Ambiente 3D Integrado.
 
 | Área | O que o usuário encontra |
 |---|---|
@@ -220,7 +220,7 @@ Gestor Ambiental · Engenheiro Ambiental e Sanitarista
 
 ## 📄 Licença
 
-Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição e autorização do autor, inclusive para uso comercial. Reprodução sem atribuição ou sem autorização do autor configura plágio e violação de direitos autorais, nos termos da Lei nº 9.610/1998.
+Central de conformidade — Documentos e Condicionantes: licenças e prazos, condicionantes, outorgas, ETA/ETE e laudos, resíduos e MTR, fiscalização e TAC, regulação e Selo Verde, em estado aguardando dados da empresa (sem números inventados). Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição e autorização do autor, inclusive para uso comercial. Reprodução sem atribuição ou sem autorização do autor configura plágio e violação de direitos autorais, nos termos da Lei nº 9.610/1998.
 
 ---
 
