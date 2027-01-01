@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:06281f,50:0b4f3a,100:0ea5a4&text=Dashboard%20de%20Meio%20Ambiente&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Power%20BI%20%7C%20Noite%20Amaz%C3%B4nica%203D%20%7C%2020%20p%C3%A1ginas%20interativas&descAlignY=60&descSize=18" width="100%" alt="Dashboard de Meio Ambiente em Power BI" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:06281f,50:0b4f3a,100:0ea5a4&text=Dashboard%20de%20Meio%20Ambiente&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Power%20BI%20%7C%20Noite%20Amaz%C3%B4nica%203D%20%7C%2027%20p%C3%A1ginas%20interativas&descAlignY=60&descSize=18" width="100%" alt="Dashboard de Meio Ambiente em Power BI" />
 
 <br/>
 
@@ -22,11 +22,17 @@
 
 ## 📌 Visão geral
 
-O **Dashboard de Meio Ambiente** é um relatório interativo em **Power BI** com **20 páginas**, identidade visual própria no tema **Noite Amazônica 3D** e padrão de leitura **Brasil/UF**.
+O **Dashboard de Meio Ambiente** é um relatório interativo em **Power BI** com **27 páginas**, identidade visual própria no tema **Noite Amazônica 3D** e padrão de leitura **Brasil/UF**.
 
 A proposta é sair do gráfico isolado e construir uma experiência de investigação: o usuário navega por botões e ícones, cruza filtros entre páginas, compara territórios e aprofunda cada tema sem perder o contexto nacional.
 
 > Pergunta central do projeto: **como transformar dados ambientais dispersos em uma leitura territorial clara, comparável e útil para decidir?**
+
+### 🎬 Demonstração — mapa 3D em ação
+
+<img src="images/dashboard-meio-ambiente-demo.gif" width="100%" alt="GIF demonstrativo do Dashboard de Meio Ambiente, com foco na representação 3D do mapa" />
+
+*Demonstração lenta do dashboard, com foco na representação 3D do mapa do Brasil — Ambiente 3D Integrado e Cartografia Temática: o mapa fica frontal em pé, arrastar move/inclina livremente e as camadas territoriais respondem ao cruzamento de filtros.*
 
 ### KPIs da Central (2025 / Brasil)
 
@@ -58,7 +64,7 @@ dashboard-meio-ambiente-powerbi/
 ├── docs/            # Dicionário de dados e de indicadores
 │   ├── dicionario_dados.md
 │   └── dicionario-de-indicadores.md
-├── images/          # Capturas reais das páginas do dashboard
+├── images/          # Capturas reais, GIF demonstrativo 3D e fotos dos módulos
 ├── powerbi/         # Referências do relatório e do tema visual
 └── README.md        # Apresentação do projeto
 ```
@@ -138,7 +144,7 @@ Medidas DAX, categorias e fórmulas: **não evidenciadas** na extração — nã
 
 ## 🧭 Estrutura do dashboard
 
-As **20 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, Cobertura e Uso da Terra, Desmatamento e Focos, Energia, Água e Esgoto, Resíduos, Cartografia Temática, Documentos e Condicionantes, Descarbonização, Metodologia e Fontes, Cruzamentos por UF, Dinâmica Brasil no Tempo, Índice de Pressão Ambiental, Análises Guiadas, NASA e Material Particulado e Ambiente 3D Integrado.
+As **27 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, Cobertura e Uso da Terra, Desmatamento e Focos, Energia, Água e Esgoto, Resíduos, Cartografia Temática, Documentos e Condicionantes, Descarbonização, Metodologia e Fontes, Cruzamentos por UF, Dinâmica Brasil no Tempo, Índice de Pressão Ambiental, Análises Guiadas, NASA e Material Particulado, Ambiente 3D Integrado, ETA, ETE e Análises Químicas, Regulação, Descarbonização e Selo Verde, Licenças e Prazos, Resíduos e MTR, Qualidade da Água — IQA, Visão Corporativa Ambiental, KPI Instantâneo, Índice Territorial Municipal e Empreendimentos e Potencial Poluidor.
 
 | Área | O que o usuário encontra |
 |---|---|
@@ -151,7 +157,7 @@ As **20 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, C
 | 💧 **Água e Esgoto** | Indicadores e totais de saneamento |
 | ♻️ **Resíduos** | Geração e destinação de resíduos |
 | 🗺️ **Cartografia Temática** | Mapas temáticos com camadas e interação territorial |
-| 📄 **Documentos e Condicionantes** | Área documental do projeto |
+| 📄 **Documentos e Condicionantes** | Central de conformidade ambiental |
 | 🌱 **Descarbonização** | Trajetória, KPIs e leitura de transição |
 | 🔬 **Metodologia e Fontes** | Premissas, métodos e fontes |
 | 🧭 **Cruzamentos por UF** | Comparação territorial entre estados |
@@ -160,8 +166,42 @@ As **20 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, C
 | 🧪 **Análises Guiadas** | Investigações orientadas por pergunta |
 | 🛰️ **NASA e Material Particulado** | Camada de referência espacial e qualidade do ar |
 | 🌐 **Ambiente 3D Integrado** | Mapa 3D interativo do Brasil com camadas selecionáveis |
+| 🧫 **ETA, ETE e Análises Químicas** | Limites de referência e rotina de laudos |
+| 🏅 **Regulação, Descarbonização e Selo Verde** | Marcos legais, escopos GEE e evidências |
 
-> Capturas das páginas internas serão publicadas a partir da versão promovida do relatório; por enquanto, a vitrine é a capa acima.
+---
+
+## 🧩 Seção operacional — módulos novos
+
+Sete módulos operacionais foram implantados a partir da Central de conformidade (Documentos e Condicionantes), com grelha de sub-botões de navegação. Estão em **estado aguardando dados da empresa**: KPIs exibem «—» e nenhum número, documento ou índice é inventado até ao cadastro real de licenças, outorgas, condicionantes, laudos e evidências. Onde há dados públicos já existentes no modelo, os painéis trazem visuais reais (por exemplo, declarantes SINIR por UF em Resíduos e MTR e atendimento de água/esgoto por UF no IQA).
+
+1. **Licenças e Prazos** — tipos de licença, janela legal de renovação e semáforo de vencimentos
+2. **Resíduos e MTR** — manifestos, destinação e passivo de declarantes
+3. **Qualidade da Água — IQA** — índice de qualidade da água e cobertura de saneamento
+4. **Visão Corporativa Ambiental** — energia, emissões e cobertura em leitura executiva
+5. **KPI Instantâneo** — indicadores operacionais do dia
+6. **Índice Territorial Municipal** — leitura ambiental por município
+7. **Empreendimentos e Potencial Poluidor** — cadastro e potencial poluidor
+
+<img src="images/documentos-e-condicionantes.png" width="100%" alt="Documentos e Condicionantes — Central de conformidade" />
+
+*Documentos e Condicionantes — Central de conformidade, aguardando dados da empresa.*
+
+<img src="images/modulo-licencas-e-prazos.png" width="100%" alt="Módulo Licenças e Prazos" />
+
+*Módulo Licenças e Prazos.*
+
+<img src="images/modulo-residuos-e-mtr.png" width="100%" alt="Módulo Resíduos e MTR" />
+
+*Módulo Resíduos e MTR.*
+
+<img src="images/modulo-qualidade-da-agua-iqa.png" width="100%" alt="Módulo Qualidade da Água — IQA" />
+
+*Módulo Qualidade da Água — IQA.*
+
+<img src="images/modulo-visao-corporativa.png" width="100%" alt="Módulo Visão Corporativa Ambiental" />
+
+*Módulo Visão Corporativa Ambiental.*
 
 ---
 
@@ -178,7 +218,7 @@ As **20 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, C
 
 ## 🔗 Acesso ao Dashboard
 
-➡️ **[Abrir o dashboard publicado no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMTQ3YmFmM2ItZDViMy00NGYwLTgxNmEtMjJjM2QyNDdhNmUwIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
+➡️ **[Abrir o dashboard publicado no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMTQ3YmFmM2ItZDViMy00NGYwLTgxNmEtMjJjM2QyNDdhNmUwIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)** — link público, sem login.
 
 ---
 
@@ -201,9 +241,9 @@ As **20 páginas** do relatório: Capa, Central de Indicadores, Emissões GEE, C
 ## 🚀 Roadmap
 
 - [x] Publicar a captura da capa neste README
-- [ ] Publicar capturas validadas da versão promovida do relatório
+- [x] Publicar GIF demonstrativo com foco no mapa 3D e fotos dos módulos
 - [ ] Documentar tabelas, relacionamentos e medidas a partir do modelo (PBIP)
-- [ ] Adicionar vídeo curto de navegação pelo ambiente 3D
+- [ ] Ligar os módulos operacionais aos dados reais da empresa (staging)
 - [ ] Evoluir alertas e metas por tema e por UF
 
 ---
