@@ -218,7 +218,7 @@ Sete módulos operacionais foram implantados a partir da Central de conformidade
 
 ## 🔗 Acesso ao Dashboard
 
-➡️ **[Abrir o dashboard publicado no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMTQ3YmFmM2ItZDViMy00NGYwLTgxNmEtMjJjM2QyNDdhNmUwIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)** — link público, sem login.
+➡️ **[Abrir o dashboard publicado no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMTQ3YmFmM2ItZDViMy00NGYwLTgxNmEtMjJjM2QyNDdhNmUwIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9&pageName=5574aed07b512ee37b03)** — link público, sem login.
 
 ---
 
