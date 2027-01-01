@@ -28,7 +28,22 @@ A proposta é sair do gráfico isolado e construir uma experiência de investiga
 
 > Pergunta central do projeto: **como transformar dados ambientais dispersos em uma leitura territorial clara, comparável e útil para decidir?**
 
-## De onde vêm os dados — fontes de dados  Todos os dados são públicos, tratados e agregados por UF/ano no padrão Brasil/UF. Origem de cada grupo usado no dashboard:  - **Emissões de GEE:** SEEG (Sistema de Estimativas de Emissões de Gases de Efeito Estufa, Observatório do Clima) — emissões totais e por setor, uso da terra, agropecuária e energia. - **Desmatamento:** INPE PRODES — incremento anual de desmatamento (km²/ano). - **Focos de calor:** INPE Programa Queimadas / BDQueimadas — soma dos 12 meses por UF/ano. - **Cobertura e uso da terra / floresta:** MapBiomas — cobertura florestal e uso da terra; o material particulado PM2,5/PM10 está associado à página NASA/MapBiomas, conforme já consta no dashboard. - **Água e esgoto:** SINISA (Sistema Nacional de Informações em Saneamento Básico) — atendimento de água, coleta de esgoto e perdas. - **Recursos hídricos/outorgas:** ANA/SNIRH, quando referido nas páginas de água e documentação. - **Energia:** EPE/BEN, conforme já citado neste README e na metodologia do dashboard.  ### NASA — observação da Terra em destaque  A página NASA e as camadas do mapa 3D usam dados de observação da Terra da NASA: **NASA POWER** (Prediction Of Worldwide Energy Resources) para temperatura, precipitação/chuva, umidade do solo na zona da raiz (GWETROOT) e radiação; **NDVI** (índice de vegetação) de sensores orbitais NASA; e **GRACE** (Gravity Recovery and Climate Experiment) para a anomalia de armazenamento total de água (TWS, cm). São médias zonais por UF (grade de ~0,5° no POWER), em séries anuais, e servem para cruzar clima, vegetação e água com focos de calor, PRODES, emissões e floresta nas correlações do dashboard. O portal de acesso aos dados NASA é o NASA Earthdata, conforme referido na metodologia.  > **Nota de método:** dados públicos, tratados e agregados por UF/ano (Brasil/UF), sem dados confidenciais de empresa. Licenças, outorgas, condicionantes e laudos da seção operacional aguardam dados reais da empresa e não são inventados. Valores podem divergir por ano-base ou definição de cada fonte.  ### 🎬 Demonstração — mapa 3D em ação
+## De onde vêm os dados — fontes de dados
+
+Todos os dados são públicos, tratados e agregados por UF/ano no padrão Brasil/UF. Origem de cada grupo usado no dashboard:
+  - **Emissões de GEE:** SEEG (Sistema de Estimativas de Emissões de Gases de Efeito Estufa, Observatório do Clima) — emissões totais e por setor, uso da terra, agropecuária e energia.
+- **Desmatamento:** INPE PRODES — incremento anual de desmatamento (km²/ano).
+- **Focos de calor:** INPE Programa Queimadas / BDQueimadas — soma dos 12 meses por UF/ano.
+- **Cobertura e uso da terra / floresta:** MapBiomas — cobertura florestal e uso da terra; o material particulado PM2,5/PM10 está associado à página NASA/MapBiomas, conforme já consta no dashboard.
+- **Água e esgoto:** SINISA (Sistema Nacional de Informações em Saneamento Básico) — atendimento de água, coleta de esgoto e perdas.
+- **Recursos hídricos/outorgas:** ANA/SNIRH, quando referido nas páginas de água e documentação.
+- **Energia:** EPE/BEN, conforme já citado neste README e na metodologia do dashboard.
+
+### NASA — observação da Terra em destaque
+
+A página NASA e as camadas do mapa 3D usam dados de observação da Terra da NASA: **NASA POWER** (Prediction Of Worldwide Energy Resources) para temperatura, precipitação/chuva, umidade do solo na zona da raiz (GWETROOT) e radiação; **NDVI** (índice de vegetação) de sensores orbitais NASA; e **GRACE** (Gravity Recovery and Climate Experiment) para a anomalia de armazenamento total de água (TWS, cm). São médias zonais por UF (grade de ~0,5° no POWER), em séries anuais, e servem para cruzar clima, vegetação e água com focos de calor, PRODES, emissões e floresta nas correlações do dashboard. O portal de acesso aos dados NASA é o NASA Earthdata, conforme referido na metodologia.  
+
+> **Nota de método:** dados públicos, tratados e agregados por UF/ano (Brasil/UF), sem dados confidenciais de empresa. Licenças, outorgas, condicionantes e laudos da seção operacional aguardam dados reais da empresa e não são inventados. Valores podem divergir por ano-base ou definição de cada fonte.  ### 🎬 Demonstração — mapa 3D em ação
 
 <img src="images/dashboard-meio-ambiente-demo.gif" width="100%" alt="GIF demonstrativo do Dashboard de Meio Ambiente, com foco na representação 3D do mapa" />
 
