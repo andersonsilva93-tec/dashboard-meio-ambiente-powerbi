@@ -12,7 +12,10 @@
 
 <br/><br/>
 
-**Um painel analítico para enxergar o Brasil ambiental em camadas: energia, água, emissões, cobertura, território e clima — com navegação 3D e cruzamento de filtros entre páginas.**
+**Um painel analítico para enxergar o Brasil ambiental em camadas: energia, água, emissões, cobertura, território e clima — com navegação 3D e cruzamento de filtros entre páginas.
+
+🎓 FORMAÇÃO:  - Químico Industrial pela UNIPAR, Gestor Ambiental pela Unicive, Engenheiro Ambiental e Sanitarista pela Unifateci. Especialista em Análises Químicas Ambientais pela UFCAT, Auditor Líder RAC pela ATSG.
+**
 
 <img src="images/capa.png" width="100%" alt="Capa do Dashboard de Meio Ambiente — Planeta Órbita" />
 
